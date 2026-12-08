@@ -1,0 +1,15 @@
+test_actual_output (test_output_contract.OutputContractTest.test_actual_output) ... ok
+test_reject_changed_heading_body_caption (test_output_contract.OutputContractTest.test_reject_changed_heading_body_caption) ... ok
+test_reject_missing_page (test_output_contract.OutputContractTest.test_reject_missing_page) ... ok
+test_reject_missing_required_field (test_output_contract.OutputContractTest.test_reject_missing_required_field) ... ok
+test_reject_reordered_pages (test_output_contract.OutputContractTest.test_reject_reordered_pages) ... ok
+test_reject_undeclared_field (test_output_contract.OutputContractTest.test_reject_undeclared_field) ... ok
+test_reject_wrong_page_type (test_output_contract.OutputContractTest.test_reject_wrong_page_type) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK
+
+公式検証: Skill is valid!
+相対リンク: 全件有効

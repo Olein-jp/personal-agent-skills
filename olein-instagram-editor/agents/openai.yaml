@@ -1,0 +1,4 @@
+interface:
+  display_name: "オレイン Instagram 編集"
+  short_description: "非制作者に届く投稿企画と原稿を整え、信頼から相談や仕事の依頼につなげる"
+  default_prompt: "$olein-instagram-editor で、WordPressの更新に不安がある担当者向けのカルーセル原稿とキャプションを作り、品質レビューしてください。"
