@@ -35,7 +35,7 @@ python3 -B <skill-dir>/scripts/validate_maintenance.py <record.json>
 
 ## ready
 
-検証記録を候補に合わせて更新し、`phase` を `ready` にする。`tested_revision` は検証したソースの Git ツリー ID を入れる。コミット済みなら `git rev-parse <sha>^{tree}`、未コミットの候補なら一時コピーまたは別インデックスで対象ファイルだけのツリーを作って比較する。通常の作業インデックスを検証用に書き換えない。パッケージ等の生成物は、配布に採用する実物のハッシュを別に記録する。
+検証記録を候補に合わせて更新し、`phase` を `ready` にする。MAINTAIN では[ローカルにコミットする手順](release-workflow.md#ローカルにコミットするmaintain)を先に済ませる。`tested_revision` に検証したソースのツリー ID、`candidate.revision` にコミットのツリー ID を入れ、`candidate.commit` と照合根拠を添える。PREPARE では一時コピーまたは別インデックスで用意した候補のツリー ID を使う。生成物は、配布に採用する実物のハッシュを別に記録する。
 
 ```json
 {

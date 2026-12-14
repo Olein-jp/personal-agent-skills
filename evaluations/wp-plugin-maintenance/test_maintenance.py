@@ -114,9 +114,12 @@ class DecisionTests(unittest.TestCase):
         self.assert_status("BLOCKED")
 
     def test_t06_all_pass(self):
+        commit = self.data["candidate"].pop("commit")
         self.data["phase"] = "verify"
         self.assert_status("VERIFIED")
         self.data["phase"] = "ready"
+        self.assert_status("BLOCKED")
+        self.data["candidate"]["commit"] = commit
         self.assert_status("RELEASE_READY", publish=True)
 
     def test_t07_required_failure(self):
