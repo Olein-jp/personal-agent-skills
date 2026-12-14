@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Plugin Maintenance"
+  short_description: "WordPress プラグインの互換性検証とメンテナンスリリース"
+  default_prompt: "$wp-plugin-maintenance を CHECK モードで使い、このプラグインの最新安定版 WordPress との互換性を検証してください。"

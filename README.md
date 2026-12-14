@@ -21,7 +21,34 @@
 - `olein-content-conversion`: 記事の検索意図・情報品質・相談価値・サービスとの関連・導線を根拠付きで監査し、PLAN / AUDIT / REVISEで改善する。導入・使用例・検証方法は [専用README](olein-content-conversion/README.md) を参照
 - `olein-content-publication-qa`: オレインデザインの記事成果物を照合し、公開前のBlocking問題、確認待ち、任意改善を判定する
 - `olein-writing-style`: Olein らしい日本語文体で記事、告知、説明文を作成する
+- `wp-plugin-maintenance`: WordPress の最新安定版との互換性検証から、必要な場合のパッチ更新と既存手順での公開までを進める
 - `wp-plugin-review`: WordPress プラグインを WPCS とセキュリティ中心にレビューし、修正方針と PR 準備情報まで整理する
+
+## `wp-plugin-maintenance` の利用
+
+対象プラグインのリポジトリで Codex を開き、次のように依頼します。スクリプトの実行には Python 3 が必要です。
+
+```text
+$wp-plugin-maintenance を CHECK モードで使い、最新安定版 WordPress との互換性を検証してください。
+$wp-plugin-maintenance を PREPARE モードで使い、WordPress の指定版に向けた修正と配布物の検証まで進めてください。
+$wp-plugin-maintenance を使い、最新安定版 WordPress 向けのメンテナンスを行ってください。
+```
+
+| モード | 作業範囲 |
+| --- | --- |
+| CHECK | 隔離環境で互換性を検証し、実測値と未検証項目を報告 |
+| PREPARE | 必要な修正と版更新、配布物のビルド・検証まで |
+| MAINTAIN | 更新が必要な場合はコミットし、既存経路で公開して配布先まで確認。既存経路がなければコミットまで |
+
+通常作業の初期推奨は GPT-6 Luna の低推論、限定的な切り分けは中推論です。互換性の原因解析・修正は GPT-6.2 Sol の中推論、複雑な場合は高推論を目安にします。実行前に Codex 側で選択します。[GPT-6 Luna の公式案内](https://openai.com/index/introducing-gpt-6-sol-and-luna/)・[GPT-6.2 Sol の公式案内](https://openai.com/index/introducing-gpt-6-2-astra-sol/)。
+
+判定スクリプトは記録された実測値と公開条件を照合します。動作ログと公開先は実行担当が確認し、プロジェクト固有のテスト・公開コマンドを使います。環境や証拠不足で必須検証が成立しない場合は公開を停止します。
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s evaluations/wp-plugin-maintenance -v
+```
+
+詳細は [スキルの手順](wp-plugin-maintenance/SKILL.md)、[検証記録の形式](wp-plugin-maintenance/references/record.md)、[受け入れ評価](evaluations/wp-plugin-maintenance/README.md) を参照してください。
 
 ## `olein-content-publication-qa`の利用
 
