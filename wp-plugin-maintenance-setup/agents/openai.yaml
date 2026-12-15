@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Plugin Maintenance Setup"
+  short_description: "WordPress プラグインの開発資料と検証・保守基盤を整備する"
+  default_prompt: "$wp-plugin-maintenance-setup を使って、このプラグインの開発資料と保守基盤を整備してください。"

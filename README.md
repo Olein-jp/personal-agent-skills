@@ -22,6 +22,7 @@
 - `olein-content-publication-qa`: オレインデザインの記事成果物を照合し、公開前のBlocking問題、確認待ち、任意改善を判定する
 - `olein-writing-style`: Olein らしい日本語文体で記事、告知、説明文を作成する
 - `wp-plugin-maintenance`: WordPress の最新安定版との互換性検証から、必要な場合のパッチ更新と既存手順での公開までを進める
+- `wp-plugin-maintenance-setup` — 新規・既存プラグインの AGENTS.md、機能とテストの対応、保守・配布手順を整備し、`wp-plugin-maintenance` に引き継ぐ。[利用ガイド](docs/wp-plugin-maintenance-setup.md)
 - `wp-plugin-review`: WordPress プラグインを WPCS とセキュリティ中心にレビューし、修正方針と PR 準備情報まで整理する
 
 ## `wp-plugin-maintenance` の利用
