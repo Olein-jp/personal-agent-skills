@@ -38,6 +38,10 @@ Ziegenbein, Stahl, and Wachsmuth (2026) は、不適切な議論文の編集課�
 - 実装ルール: 診断してから局所編集し、原文との比較で意味保持を検証する。構成変更は必要な場合に限る。
 - 一次資料: [Teaching LLMs Human-Like Editing of Inappropriate Argumentation via Reinforcement Learning](https://arxiv.org/abs/2604.12770)
 
+## 日本語の読解への補助
+
+文化庁・文化審議会『[公用文作成の考え方](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93650001_02.pdf)』（2022年建議、2026-12-22参照）は読み手と目的に応じた説明を重視する。係り受けや情報配分の点検に考え方を利用できるが、公用文の語調・表記規則をブログやエッセイに強制しない。
+
 ## 運用上の限界
 
 - 英語研究から日本語へ編集規則を移す場合、語順、省略、助詞、敬語、段落慣習の違いを考慮する。

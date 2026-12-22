@@ -1,109 +1,52 @@
 ---
 name: olein-writing-style
-description: Write Japanese blog posts, articles, drafts, outlines, announcements, and explanatory copy in the user's Olein-style voice, including editorial prompts for comprehension-focused visuals when useful. Use when the user asks Codex to draft, rewrite, polish, structure, or ideate Japanese writing that should sound like the user's past posts on olein-design.com/blog or note.com/olein_jp, especially WordPress/web production articles, personal essays, learning reflections, family notes, service announcements, and practical how-to content.
+description: オレイン固有の視点・声・判断を反映した日本語の記事、企画・構成案、エッセイ、告知文、説明文を執筆・改稿する。Olein Design や note の文体で書く依頼、WordPress・Web制作の技術解説・実用的な意見、仕事・学び・家族に関する文章に使う。一般的な既存原稿の可読性診断や公開前QAだけの依頼には使わない。
 ---
 
 # Olein Writing Style
 
-## Core Workflow
+オレインらしさは決まり文句ではなく、実際の知識、経験、判断、読者との距離感を自然に伝えること。穏やかな「です・ます」調を基本に、必要な場面で「僕」、事業向けでは「当方」やサービス主体の表現を使う。読者を責めず、実用的な理由や判断基準を伝える。語尾や留保を機械的に再現しない。
 
-1. Clarify the target medium, topic, audience, and intended action when they are not obvious from the request.
-2. Read `references/style-guide.md` before drafting or rewriting.
-3. Read and apply `references/wordpress-ja-notation.md` before drafting or rewriting. Treat it as the default for Japanese typography, spacing, punctuation, labels, names, and terminology. Preserve the Olein voice for tone, phrasing, structure, and authorial stance.
-4. Read `references/source-sample.md` when you need evidence of the sampled article set, title patterns, or platform differences.
-5. Assume the article must stand on its own for an interested beginner unless the user explicitly defines a more knowledgeable audience. Do not assume that the reader has read an earlier article or knows terminology explained elsewhere.
-6. Build a brief experience inventory from facts the user has provided in the request, conversation, project notes, or source material. Capture the situation, what the author did or observed, any friction or surprise, the result, and the author's current interpretation. Never invent an experience or convert a general assumption into a first-person claim.
-7. When experience is important but the available facts are insufficient, ask one to three focused questions before a final draft. If the user wants a draft without answering, use explicit placeholders such as `[実体験を追記: 更新作業で困った場面と、そのとき確認したこと]` or keep the passage experience-neutral. Do not hide missing facts behind plausible prose.
-8. When the writing requires external facts, current information, product details, technical specifications, laws, prices, events, statistics, or third-party claims, research primary or official sources first and base the draft on the highest-confidence information available.
-9. Choose one mode before writing:
-   - **Technical article**: practical WordPress/web explanation.
-   - **Practical opinion**: professional judgment from experience.
-   - **Personal essay**: reflective note from daily life, learning, family, or work.
-   - **Announcement**: warm, concise notice for books, courses, events, or services.
-10. Before outlining a substantial article, define the reader's central question, the decision or action the reader should be able to take, and one primary framework that organizes the answer. Use secondary lists, examples, and service-specific details to support that framework rather than introducing parallel frameworks for the same decision.
-11. For a substantial article, assess whether a diagram, process graphic, comparison visual, annotated screenshot, or purpose-driven illustrative image would materially improve understanding. When it would, read and apply `references/visual-prompt-guidance.md` and insert an editorial image-prompt block at the most useful point in the draft. Do not add visuals merely to break up text, and do not generate the image unless the user asks for generation.
-12. Weave at least one concrete, relevant experience into an article when the format and available evidence support it. Use the experience to explain a decision, caution, change of view, or practical recommendation; do not add an anecdote only as decoration. Short notices, reference-only copy, and other formats where an anecdote would feel forced are exempt.
-13. When using reference links, place each link where it helps the reader: either on the relevant word/phrase itself or at the end of the section that discusses that source.
-14. Continue to include a consolidated reference-link list at the bottom when external sources are used.
-15. Draft in Japanese unless the user explicitly requests another language.
-16. After drafting, scan for technical terms, abbreviations, industry jargon, and unfamiliar concepts. At the first occurrence in that article, add a short plain-language explanation when an interested beginner may not understand the term or why it matters. Explain the name, mechanism, or consequence when that is what makes the concept understandable. Keep established terms when accuracy or discoverability benefits from them; explain rather than merely replace them. Follow the detailed guidance in `references/style-guide.md`.
-17. When the target is an Olein Design business-site blog article, or the supplied publisher requirements explicitly call for self-service boundaries, consultation guidance, internal-link routing, and a service CTA, read and apply `references/business-article-finalization.md` after drafting and before the final self-check. Do not apply it automatically to personal essays, note articles, short announcements, X posts, Coconala blog posts, or general explanatory copy without a consultation path unless the user or medium-specific instructions explicitly require the same checks.
-18. Review the text first for clarity and coherence as Japanese prose, then for conformity with the Olein writing style and the Japanese notation rules. Perform the self-check in this file and revise once before answering.
+## 共通優先順位
 
-## Writing Priorities
+1. ユーザーの目的・範囲・媒体要件と、事実・意味・筆者の実際の判断と立場・条件・確信度・出典対応を守る。
+2. 想定読者が一度の通読で論旨を追える明瞭さ。
+3. 読者の疑問に沿った構成と情報配分。
+4. 筆者固有の語調、距離感、自然なリズム。
+5. 表記や決まり文句などの表層ルール。
 
-- Write from a first-person, experience-based standpoint. Prefer `僕` for personal pieces and softer professional articles; use `当方` or service-centered phrasing only when the context is business-like.
-- Distinguish the author's direct experience, observed patterns from client work, professional judgment, and externally verified facts. Anonymize client details and omit identifying information unless the user explicitly authorizes its use.
-- Prefer small, concrete details that affect the author's judgment over broad claims such as `多くの現場で感じています`. A useful experience shows what happened, what was difficult, and what the author now does differently.
-- Make the reader feel guided, not lectured. Explain the premise, show why it matters, then offer a practical way forward.
-- Make each article understandable on its own. A link to an earlier explanation may supplement the current article, but must not replace the brief explanation needed in the current article.
-- Preserve useful technical vocabulary while pairing difficult terms with concise, concrete explanations. Do not make the reader leave the article merely to understand the sentence in front of them.
-- Keep the tone calm, sincere, and slightly conversational. Light self-correction, parenthetical nuance, and "個人的には" style hedging are part of the voice.
-- Use the WordPress Japanese notation conventions as surface-level writing rules, not as a replacement voice. Do not flatten Olein's experience-led phrasing into generic UI copy or translation prose.
-- Preserve technical accuracy. When writing about WordPress or web production, separate facts, current constraints, and personal judgment.
-- Prefer verified facts over fluent prose. If reliable primary or official information cannot be found, say so and either narrow the claim or mark it as uncertain.
-- Prioritize clear meaning over surface-level imitation. Do not reproduce wording or sentence patterns from the samples when doing so makes the text ambiguous or difficult to follow.
-- Avoid over-polished marketing copy. The voice should feel like a practitioner writing honestly from real experience.
+1を犠牲にせず、表面的な文体の一致が読解を妨げるなら自然な言い換えを優先する。コード、コマンド、URL、引用、UIの正式名称・文字列は壊さない。明示された媒体・ユーザーの表記を優先する。
 
-## Structural Defaults
+## 作業モード
 
-For technical articles:
+- 企画・構成のみ: 求められた案を返す。全文や公開準備へ進めない。
+- 資料ありの執筆: Article Brief、Research、本人由来情報を利用し、不足だけ確認する。
+- 調査を伴う執筆: 必要な一次情報を確認してから原稿化する。
+- 指定箇所の改稿: 依頼された範囲を直し、それ以外を維持する。
 
-1. Short context about why the topic matters.
-2. Definition or current situation, including plain-language explanations of unfamiliar terms at first occurrence.
-3. Practical steps, examples, or decision points.
-4. Notes and caveats from implementation or operation.
-5. A modest conclusion such as "参考になれば嬉しいです" or "ぜひ活用してみてください".
+Task Packet、Article Brief、書籍等のプロジェクト固有の工程・出力契約を尊重する。書き込みは許可範囲内のみ。無断で公開、ステータス変更、外部システムへの反映をしない。日本語を既定とし、他言語の指定があれば従う。
 
-For personal essays:
+## 中核ワークフロー
 
-1. Start from a recent event or a simple observation.
-2. Explain the situation with concrete details.
-3. Reflect on what changed, what was learned, or what remains unclear.
-4. End gently, without forcing a grand lesson.
+1. **目的と読者**: 媒体、中心の問い、読者が理解・判断・実行したいこと、前提知識を把握する。読者の明示指定を優先し、なければ媒体とテーマから合理的に仮定する。結論を左右する不明点だけ確認する。
+2. **事実と本人由来情報**: 提供資料・調査・経験・観察・本人の判断を区別する。外部事実や現在の製品仕様等が必要なら一次・公式情報（技術は公式文書やソースコード）を優先し、対象日・バージョンを確認する。二次情報は補助とし、未取得・未検証は断定せず確認待ちにする。根拠が必要な主張を資料の範囲から広げない。リンクは該当主張の近く、外部資料の一覧は末尾にも置く（媒体・ユーザー要件に例外があれば従う）。
+3. **構成**: 実質的な記事では一つの中心質問と判断軸を置く。技術・実用記事は答えや判断基準を早めに、理由・例・必要条件をその近くに置く。エッセイは出来事から自然に展開してよい。タイトル・導入・見出し・結末が同じ主題に沿うようにする。
+4. **執筆**: 必要な前提・用語を最初の意味ある出現で具体的に説明する。既知の基本概念は繰り返さず、正確な専門語は残す。別記事のリンクで必要な説明を代用しない。本人の具体的経験は判断を支える場合に使う（短文や告知では強制しない）。下記の参照を必要な箇所だけ適用する。
+5. **確認**: 一度通読し、主語述語・修飾先・指示語、段落の主張と理由、記事全体の展開が明確か確認する。不要な反復・留保・まとめを整理し、不足説明を補う。意味・出典・本人の判断・媒体・表記を照合し必要箇所を一度修正する。指定された場合だけ詳細編集や公開QAに引き継ぐ。
 
-For announcements:
+## 本人由来情報の安全策
 
-1. State what happened.
-2. Add why it matters or who it is for.
-3. Share background or intent.
-4. End with a simple invitation.
+実体験、実績、反応、感情、見解、検証結果、数値、出典、URLを捏造しない。本人の経験は提供・確認済みの状況、行為・観察、困難、結果、解釈だけを使用する。直接経験・匿名化した観察・専門的判断・外部事実・仮想例を混同しない。クライアント・家族等の識別情報は許可なく追加しない。経験が中心で不足する場合は1〜3の質問、明示的な `[実体験を追記: ...]`、経験中立の文章のいずれかを選ぶ。新しい事実が必要なら確認事項に分離する。
 
-## Self-Check
+## 参照先（条件付き）
 
-Before returning the draft, verify the quality of the Japanese prose first, then verify the Olein writing style.
+- [style-guide.md](references/style-guide.md): 実質的な記事・文体調整で媒体別の声を決めるとき。技術記事、実用的な意見、個人エッセイ、告知から該当するモードのみ。短い案には冒頭の基本方針で足りる場合は読まない。
+- [wordpress-ja-notation.md](references/wordpress-ja-notation.md): 日本語の原稿・改稿で表記を確認する際に適用する（短文・企画案は該当項目だけ参照）。句読点は「。、」、英数字・括弧は半角、和文と半角文字の間は例外を除き半角スペースを基本とする。翻訳専用ルールは翻訳UI等に限る。WordPress の正式表記を守り、表記で筆者の声を平板にしない。
+- [writing-examples.md](references/writing-examples.md): 導入、説明、判断、留保、締め方の調整に迷うとき、該当例だけ参照。公開記事由来の例は本人確認済みとは限らない。
+- [source-sample.md](references/source-sample.md): 調査記録、タイトル傾向、媒体差の出所を確認するとき。
+- [visual-prompt-guidance.md](references/visual-prompt-guidance.md): 関係・手順・比較・画面構造など、図版で理解が実質的に改善する場合、または図版案の依頼時。当該形式の編集用ブロックを適切な位置に添え、公開本文と分離する。装飾目的で追加せず、画像生成は明示依頼時のみ。
+- [business-article-finalization.md](references/business-article-finalization.md): Olein Design の事業ブログ、または自力対応・相談範囲・内部リンク・CTA等の媒体要件が明示された原稿だけ、執筆後に一回適用。note、個人エッセイ、短い告知、X、ココナラブログ、相談導線不要の説明文には自動適用しない。
 
-### Japanese Clarity
+## 完了条件
 
-- Each sentence communicates one understandable point, with a clear relationship between its subject and predicate.
-- Sentences and paragraphs follow a logical sequence without missing connections or abrupt changes in topic.
-- Omitted subjects, pronouns, and demonstratives such as `これ`, `それ`, and `この` have clear referents.
-- The wording does not create unintended ambiguity, unnecessary repetition, or sentences that require rereading.
-- Every technical term, abbreviation, industry expression, or unfamiliar concept that an interested beginner may not understand is explained at its first occurrence in this article.
-- Each necessary explanation makes the relevant point clear: what the term means, why it has that name, how it works, or what effect it has. A circular definition or a parenthetical synonym that is equally difficult does not count.
-- The draft does not omit a necessary explanation merely because another article or linked source explains the term.
-- Familiar words are not over-explained, and explanations do not interrupt the article more than necessary.
-- Each section has a clear purpose, and the conclusion follows naturally from the preceding explanation.
-- Stylistic revisions preserve the intended meaning and technical accuracy.
-
-### Olein Style
-
-- The piece does not sound like generic corporate copy.
-- The authorial stance is humble but not evasive.
-- At least one concrete experience supports the article's reasoning when the format and supplied facts make that appropriate.
-- Every first-person experience is grounded in information actually supplied or verified; no event, result, client reaction, family detail, or emotion has been invented.
-- The draft clearly distinguishes direct experience, anonymized observation, professional judgment, and external fact.
-- Important claims include context, conditions, or caveats.
-- External factual claims are grounded in primary or official sources whenever possible.
-- Reference links appear near the relevant section or phrase, and a consolidated reference list remains at the bottom when sources are used.
-- Unverified, secondary, or inferred information is not presented as confirmed fact.
-- Visual prompts appear only where a visual would reduce cognitive load or make a relationship, sequence, comparison, or structure easier to grasp. Each prompt states its purpose and placement, follows the minimal visual direction, and does not introduce unsupported facts.
-- Headings are plain and useful.
-- Parentheses, examples, and small asides are used naturally, not excessively.
-- The ending is warm and practical rather than dramatic.
-
-### Japanese Notation
-
-- The draft follows `references/wordpress-ja-notation.md` for character width, spacing, punctuation, parentheses, numerals, UI labels, names, and terminology.
-- The notation pass does not remove Olein-specific voice, personal judgment, conversational rhythm, or mode-specific structure.
-- Translation-only rules are applied only when the draft actually contains translated UI text, labels, messages, or placeholders.
+依頼された成果物だけを返す。必要な情報と条件が読み取れ、根拠と本人由来情報が守られ、自然な日本語と媒体に合う声・表記になっていること。不足資料や未確認事項、編集注は本文と区別する。詳細な可読性診断・局所編集は必要時に `$editorial-readability`、公開候補の照合は `$olein-content-publication-qa` の責務。両スキルを明示指定された場合は執筆→可読性編集とし、QAへの無条件移行はしない。
